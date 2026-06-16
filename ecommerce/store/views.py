@@ -232,3 +232,5 @@ def payment(request):
             "currency": order['currency']
         }
     )
+    def home():
+    return "Home Page v2 - updated from app-v2"
